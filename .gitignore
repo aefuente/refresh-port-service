@@ -1,0 +1,3 @@
+helper/
+zig-out/
+.zig-cache/
